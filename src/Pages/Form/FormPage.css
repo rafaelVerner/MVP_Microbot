@@ -1,0 +1,150 @@
+@font-face {
+    font-family: 'Space Grotesk';
+    src: url('/src/Fonts/SpaceGrotesk-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+
+}
+
+.form-page{
+    background-image: url('/src/assets/BackGround.webp');
+    background-size: cover;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.form-header{
+    width: 30%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    font-size: 1.3rem;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}
+
+.form-container{
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+    background-color: white;
+    width: 30%;
+    height: 65%;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}   
+
+
+.form-inputs{
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    gap: 5%;
+    font-size: 1.3rem;
+}
+
+
+.form-inputs button{
+    border: none;
+    background-color: white;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    padding: 5px 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border: 3px solid transparent;
+}
+
+.form-inputs button:hover{
+    border: 3px solid transparent;
+    background: linear-gradient(#fff, #fff) padding-box, linear-gradient(135deg, #F45D01, #EEB902) border-box;
+}
+
+
+.form-inputs .kit-button{
+    background-color: #fff;
+    width: 18%;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding: 5px;
+    border: 3px solid transparent;
+}
+
+.form-inputs .kit-button img{
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+}
+
+.form-inputs .kit-button p{
+    text-align: center;
+}
+
+.form-inputs .kit-button:hover{
+    border: 3px solid transparent;
+    background: linear-gradient(#fff, #fff) padding-box, linear-gradient(135deg, #F45D01, #EEB902) border-box;    
+}
+
+
+.form-inputs select{
+    width: 40%;
+    text-align: center;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    border: none;
+    appearance: none;
+    background: #fff url("/src/assets/Icons/setaBaixo.png") no-repeat right 16px center;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.form-inputs select:focus{
+    outline: none;
+    border: 3px solid transparent;
+    background: linear-gradient(#fff, #fff) padding-box, linear-gradient(135deg, #F45D01, #EEB902) border-box;
+}
+
+.horario button{
+    width: 20%;
+}
+
+.submit{
+    height: auto;
+    width: 90%;
+    display: flex;
+    
+    
+}
+
+.submit button{
+    /* width: 40%; */
+    font-size: 2rem;
+}
